@@ -26,6 +26,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0977-squares-of-a-sorted-array](https://github.com/umairkhan1626/Leetcode_solutions/tree/main/0977-squares-of-a-sorted-array/) | Easy |
 | [1460-make-two-arrays-equal-by-reversing-subarrays](https://github.com/umairkhan1626/Leetcode_solutions/tree/main/1460-make-two-arrays-equal-by-reversing-subarrays/) | Easy |
 | [1470-shuffle-the-array](https://github.com/umairkhan1626/Leetcode_solutions/tree/main/1470-shuffle-the-array/) | Easy |
+| [1480-running-sum-of-1d-array](https://github.com/umairkhan1626/Leetcode_solutions/tree/main/1480-running-sum-of-1d-array/) | Easy |
 | [2270-number-of-ways-to-split-array](https://github.com/umairkhan1626/Leetcode_solutions/tree/main/2270-number-of-ways-to-split-array/) | Medium |
 | [3105-longest-strictly-increasing-or-strictly-decreasing-subarray](https://github.com/umairkhan1626/Leetcode_solutions/tree/main/3105-longest-strictly-increasing-or-strictly-decreasing-subarray/) | Easy |
 ## Two Pointers
@@ -131,5 +132,6 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0724-find-pivot-index](https://github.com/umairkhan1626/Leetcode_solutions/tree/main/0724-find-pivot-index/) | Easy |
+| [1480-running-sum-of-1d-array](https://github.com/umairkhan1626/Leetcode_solutions/tree/main/1480-running-sum-of-1d-array/) | Easy |
 | [2270-number-of-ways-to-split-array](https://github.com/umairkhan1626/Leetcode_solutions/tree/main/2270-number-of-ways-to-split-array/) | Medium |
 <!---LeetCode Topics End-->
