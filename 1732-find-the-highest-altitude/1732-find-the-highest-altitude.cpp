@@ -9,7 +9,7 @@ public:
         //     v[i+1] = sum;
         // }
         // sort(v.begin(), v.end());
-        // return v.back();             tc - nlogn
+        // return v.back();             tc - o(nlogn)
 
 
         int sum=0,m=0;
@@ -17,6 +17,6 @@ public:
             sum+=gain[i];
             m = max(m,sum);
         }
-        return m;
+        return m;                         // tc - o(n)
     }
 };
