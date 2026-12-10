@@ -15,6 +15,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0004-median-of-two-sorted-arrays](https://github.com/umairkhan1626/Leetcode_solutions/tree/main/0004-median-of-two-sorted-arrays/) | Hard |
 | [0088-merge-sorted-array](https://github.com/umairkhan1626/Leetcode_solutions/tree/main/0088-merge-sorted-array/) | Easy |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/umairkhan1626/Leetcode_solutions/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
+| [0169-majority-element](https://github.com/umairkhan1626/Leetcode_solutions/tree/main/0169-majority-element/) | Easy |
 | [0189-rotate-array](https://github.com/umairkhan1626/Leetcode_solutions/tree/main/0189-rotate-array/) | Medium |
 | [0260-single-number-iii](https://github.com/umairkhan1626/Leetcode_solutions/tree/main/0260-single-number-iii/) | Medium |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/umairkhan1626/Leetcode_solutions/tree/main/0448-find-all-numbers-disappeared-in-an-array/) | Easy |
@@ -65,6 +66,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0169-majority-element](https://github.com/umairkhan1626/Leetcode_solutions/tree/main/0169-majority-element/) | Easy |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/umairkhan1626/Leetcode_solutions/tree/main/0448-find-all-numbers-disappeared-in-an-array/) | Easy |
 | [1460-make-two-arrays-equal-by-reversing-subarrays](https://github.com/umairkhan1626/Leetcode_solutions/tree/main/1460-make-two-arrays-equal-by-reversing-subarrays/) | Easy |
 ## Tree
@@ -113,11 +115,13 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/umairkhan1626/Leetcode_solutions/tree/main/0004-median-of-two-sorted-arrays/) | Hard |
 | [0148-sort-list](https://github.com/umairkhan1626/Leetcode_solutions/tree/main/0148-sort-list/) | Medium |
+| [0169-majority-element](https://github.com/umairkhan1626/Leetcode_solutions/tree/main/0169-majority-element/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0088-merge-sorted-array](https://github.com/umairkhan1626/Leetcode_solutions/tree/main/0088-merge-sorted-array/) | Easy |
 | [0148-sort-list](https://github.com/umairkhan1626/Leetcode_solutions/tree/main/0148-sort-list/) | Medium |
+| [0169-majority-element](https://github.com/umairkhan1626/Leetcode_solutions/tree/main/0169-majority-element/) | Easy |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/umairkhan1626/Leetcode_solutions/tree/main/0462-minimum-moves-to-equal-array-elements-ii/) | Medium |
 | [0905-sort-array-by-parity](https://github.com/umairkhan1626/Leetcode_solutions/tree/main/0905-sort-array-by-parity/) | Easy |
 | [0977-squares-of-a-sorted-array](https://github.com/umairkhan1626/Leetcode_solutions/tree/main/0977-squares-of-a-sorted-array/) | Easy |
@@ -138,4 +142,12 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1732-find-the-highest-altitude](https://github.com/umairkhan1626/Leetcode_solutions/tree/main/1732-find-the-highest-altitude/) | Easy |
 | [1991-find-the-middle-index-in-array](https://github.com/umairkhan1626/Leetcode_solutions/tree/main/1991-find-the-middle-index-in-array/) | Easy |
 | [2270-number-of-ways-to-split-array](https://github.com/umairkhan1626/Leetcode_solutions/tree/main/2270-number-of-ways-to-split-array/) | Medium |
+## Counting
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0169-majority-element](https://github.com/umairkhan1626/Leetcode_solutions/tree/main/0169-majority-element/) | Easy |
+## Boyer–Moore Majority Vote Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0169-majority-element](https://github.com/umairkhan1626/Leetcode_solutions/tree/main/0169-majority-element/) | Easy |
 <!---LeetCode Topics End-->
